@@ -1,5 +1,5 @@
 /* ============================================================================
-   STYLE-HORIZONTAL.CSS - Menu Horizontal
+   STYLE.CSS - Style fusionné (Moufdi Zakaria)
    ============================================================================ */
 
 * {
@@ -20,6 +20,8 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    margin: 0;
+    padding: 0;
 }
 
 /* ============================================================================
@@ -40,6 +42,7 @@ body {
     letter-spacing: 2px;
     margin-bottom: 0.5rem;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 0;
 }
 
 .site-header .subtitle {
@@ -47,6 +50,7 @@ body {
     font-style: italic;
     color: #ecf0f1;
     letter-spacing: 1px;
+    margin: 10px 0 0 0;
 }
 
 /* ============================================================================
@@ -64,6 +68,8 @@ body {
     justify-content: center;
     gap: 3rem;
     flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
 }
 
 .site-nav li {
@@ -101,6 +107,7 @@ body {
 
 .site-nav a:hover {
     color: #f39c12;
+    text-decoration: none;
 }
 
 .site-nav a:hover:after {
@@ -152,6 +159,7 @@ body {
     font-size: 2.2rem;
     color: #2c3e50;
     font-weight: 700;
+    margin-top: 0;
 }
 
 /* ============================================================================
@@ -170,6 +178,7 @@ body {
     margin-bottom: 1.5rem;
     text-align: justify;
     color: #34495e;
+    line-height: 1.6;
 }
 
 .content-section strong {
@@ -254,6 +263,7 @@ body {
 .back-to-nav:hover {
     color: #e74c3c;
     transform: translateX(5px);
+    text-decoration: none;
 }
 
 /* ============================================================================
@@ -313,6 +323,12 @@ body {
 
     .section-header h2 {
         font-size: 1.8rem;
+    }
+
+    .profile-image {
+        float: none;
+        margin: 1.5rem auto;
+        max-width: 250px;
     }
 }
 
